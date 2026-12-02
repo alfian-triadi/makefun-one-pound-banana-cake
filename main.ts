@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // the competition's 1000-character cap.
 const RECIPE = `ONE-POUND BANANA CAKE
 
-1 lb (454g) plain flour; 1 lb (454g) butter, soft; 1 lb (454g) caster sugar; 1 lb (454g) eggs, ~9, beaten; 1 lb (454g) very ripe bananas, ~4, mashed; 2 tsp baking powder; 1 tsp vanilla; pinch of salt.
+1 lb (453g) plain flour; 1 lb (453g) butter, soft; 1 lb (453g) caster sugar; 1 lb (453g) eggs, ~9, beaten; 1 lb (453g) very ripe bananas, ~4, mashed; 2 tsp baking powder; 1 tsp vanilla; pinch of salt.
 
 1. Heat oven to 180°C (350°F). Butter and line a 23cm round tin.
 2. Beat butter and sugar 4 min until pale and fluffy.
